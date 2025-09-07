@@ -1,0 +1,22 @@
+create DATABASE cars;
+
+use cars;
+
+create table if not exists cars_data (
+	id INT PRIMARY KEY AUTO_INCREMENT,
+	Company_Names VARCHAR(50),
+    Cars_Names VARCHAR(50),
+    Engines VARCHAR(50),
+    CC_Batery_capacity VARCHAR(50),
+    Horse_Power VARCHAR(50),
+	Total_Speed VARCHAR(50),
+    Performance VARCHAR(50),
+    Cars_Prices VARCHAR(50),
+    Fuel_Types VARCHAR(50),
+    Seats INT,
+    Torque VARCHAR(50)
+);
+
+drop table cars_data;
+
+select * from cars_data;
